@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tarun Kumar | Full Stack Developer</title>
+<meta name="description" content="Tarun Kumar — B.Tech CSE student and Full Stack Developer building web, MERN-stack and AR/VR projects.">
+<link rel="stylesheet" href="Portfolio.css">
+</head>
+<body>
+<a href="#mainContent" class="skip-link">Skip to main content</a>
+
+<!-- ============ NAVBAR ============ -->
+<nav class="site-nav" aria-label="Primary">
+  <div class="nav-inner">
+    <a href="#home" class="brand" data-route="home"><span>Tarun</span><span class="brand-dot">.</span>Kumar</a>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" data-route="home">Home</a></li>
+      <li><a href="#about" data-route="about">About</a></li>
+      <li><a href="#skills" data-route="skills">Skills</a></li>
+      <li><a href="#projects" data-route="projects">Projects</a></li>
+      <li><a href="#experience" data-route="experience">Experience</a></li>
+      <li><a href="#resume" data-route="resume">Resume</a></li>
+      <li><a href="#contact" data-route="contact">Contact</a></li>
+    </ul>
+
+    <div class="nav-actions">
+      <button class="search-trigger" data-search-open type="button" aria-label="Search portfolio (Ctrl+K)">
+        <span aria-hidden="true">🔍</span>
+        <span class="search-label">Search</span>
+        <span class="search-kbd" aria-hidden="true">⌘K</span>
+      </button>
+      <button class="icon-btn" data-theme-toggle type="button" aria-label="Toggle dark mode">🌙</button>
+      <button class="icon-btn nav-toggle" id="navToggleBtn" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">☰</button>
+    </div>
+  </div>
+</nav>
+
+<main id="mainContent" class="page-shell">
+
+  <!-- ============ HOME ============ -->
+  <section class="view" data-page="home">
+    <div class="hero">
+      <div class="profile-wrap">
+        <img src="MyProfile.jpeg" alt="Portrait of Tarun Kumar" class="profile-img">
+      </div>
+      <div class="hero-badge"><span class="dot"></span> Available for opportunities</div>
+      <h1 class="hero-title">Hi, I'm <span class="accent">Tarun Kumar</span></h1>
+      <p class="role-line mono">&gt; <span id="roleText"></span><span class="cursor">|</span></p>
+      <p class="hero-sub">B.Tech CSE student and Full Stack Developer building modern, scalable, and user-focused web applications. I turn ideas into impactful digital experiences through innovative UI/UX, powerful MERN stack solutions, and real-world projects that help businesses grow.</p>
+      <div class="hero-actions">
+        <a href="#resume" class="btn btn-primary" data-route="resume">View Resume</a>
+        <a href="#projects" class="btn btn-outline" data-route="projects">View Projects</a>
+      </div>
+      <div class="hero-social" aria-label="Social links">
+        <a class="social-link" href="https://github.com/tarun005444" target="_blank" rel="noopener" title="GitHub">
+          <img src="https://cdn-icons-png.flaticon.com/256/25/25231.png" alt="GitHub" loading="lazy">
+        </a>
+        <a class="social-link" href="https://www.linkedin.com/in/tarun-kumar-ba7941296" target="_blank" rel="noopener" title="LinkedIn">
+          <img src="https://images.seeklogo.com/logo-png/24/1/linkedin-icon-logo-png_seeklogo-249364.png" alt="LinkedIn" loading="lazy">
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="view" data-page="about">
+    <div class="section">
+      <div class="section-head">
+        <span class="eyebrow">Who I Am</span>
+        <h2 class="section-title">About Me</h2>
+        <p class="section-sub">Passionate developer crafting digital experiences that matter.</p>
+      </div>
+
+      <p class="about-lead" id="aboutIntro"></p>
+
+      <div class="card-grid" id="aboutCards"></div>
+
+      <div class="goal-banner" id="aboutGoal"></div>
+    </div>
+  </section>
+
+  <!-- ============ SKILLS ============ -->
+  <section class="view" data-page="skills">
+    <div class="section">
+      <div class="section-head">
+        <span class="eyebrow">My Arsenal</span>
+        <h2 class="section-title">Skills &amp; Technologies</h2>
+        <p class="section-sub">Organized by category — search or filter to find something specific.</p>
+      </div>
+
+      <div class="local-search">
+        <label for="skillSearch" class="visually-hidden">Search skills</label>
+        <input type="search" id="skillSearch" placeholder="Search skills — e.g. React, MongoDB, Git…" autocomplete="off">
+        <button class="clear-btn" id="skillSearchClear" type="button" aria-label="Clear skill search">✕</button>
+      </div>
+
+      <div class="filter-bar" id="skillFilters" role="group" aria-label="Filter skills by category"></div>
+
+      <div id="skillsContainer"></div>
+    </div>
+  </section>
+
+  <!-- ============ PROJECTS ============ -->
+  <section class="view" data-page="projects">
+    <div class="section">
+      <div class="section-head">
+        <span class="eyebrow">My Work</span>
+        <h2 class="section-title">Featured Projects</h2>
+        <p class="section-sub">A showcase of recent work — filter by category or search by technology.</p>
+      </div>
+
+      <div class="local-search">
+        <label for="projectSearch" class="visually-hidden">Search projects</label>
+        <input type="search" id="projectSearch" placeholder="Search projects — e.g. MongoDB, VR, authentication…" autocomplete="off">
+        <button class="clear-btn" id="projectSearchClear" type="button" aria-label="Clear project search">✕</button>
+      </div>
+
+      <div class="filter-bar" id="projectFilters" role="group" aria-label="Filter projects by category"></div>
+      <p class="result-count" id="projectResultCount"></p>
+
+      <div class="projects-grid" id="projectsGrid"></div>
+    </div>
+  </section>
+
+  <!-- ============ EXPERIENCE / EDUCATION ============ -->
+  <section class="view" data-page="experience">
+    <div class="section">
+      <div class="section-head">
+        <span class="eyebrow">Journey So Far</span>
+        <h2 class="section-title">Experience &amp; Education</h2>
+        <p class="section-sub">My academic background and hands-on, project-based experience.</p>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-item">
+          <h3 id="eduDegree"></h3>
+          <span class="meta" id="eduSchool"></span>
+          <p id="eduNote"></p>
+        </div>
+        <div class="timeline-item">
+          <h3>Independent Project-Based Development</h3>
+          <span class="meta">Ongoing</span>
+          <p>Built and shipped a range of frontend, backend, MERN-stack, and AR/VR projects — see the <a href="#projects" data-route="projects">Projects</a> page for the full list, each with live links.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ RESUME ============ -->
+  <section class="view" data-page="resume">
+    <div class="section">
+      <div class="section-head">
+        <span class="eyebrow">Get My Resume</span>
+        <h2 class="section-title">Resume</h2>
+        <p class="section-sub">A comprehensive summary of my skills, projects, and experience.</p>
+      </div>
+
+      <div class="resume-card">
+        <div class="resume-icon">📄</div>
+        <h3>Tarun Kumar — Resume</h3>
+        <p style="color:var(--ink-soft)">PDF format · Full Stack Developer</p>
+        <div class="resume-actions">
+          <a class="btn btn-primary" href="Tarun-Resume.pdf" target="_blank" rel="noopener">View Resume</a>
+          <a class="btn btn-outline" href="Tarun-Resume.pdf" download="Tarun-Resume.pdf">Download Resume</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="view" data-page="contact">
+    <div class="section">
+      <div class="section-head">
+        <span class="eyebrow">Let's Connect</span>
+        <h2 class="section-title">Get In Touch</h2>
+        <p class="section-sub">Have a project in mind? Let's build something amazing together!</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-form-card">
+          <form id="contactForm" method="POST" action="https://api.web3forms.com/submit" novalidate>
+            <input type="hidden" name="access_key" value="ab2ce0a3-47a1-46ce-a35a-7212fe5d732d">
+
+            <div class="field">
+              <label for="name">Name</label>
+              <input type="text" name="name" id="name" placeholder="Your name" required>
+              <p class="field-error">Please enter your name.</p>
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input type="email" name="email" id="email" placeholder="you@example.com" required>
+              <p class="field-error">Please enter a valid email address.</p>
+            </div>
+            <div class="field">
+              <label for="phone">Phone</label>
+              <input type="tel" name="phone" id="phone" placeholder="Your phone number" required>
+              <p class="field-error">Please enter a valid phone number.</p>
+            </div>
+            <div class="field">
+              <label for="subject">Subject</label>
+              <input type="text" name="subject" id="subject" placeholder="What's this about?" required>
+              <p class="field-error">Please enter a subject.</p>
+            </div>
+            <div class="field">
+              <label for="message">Message</label>
+              <textarea name="message" id="message" placeholder="Tell me about your project…" required></textarea>
+              <p class="field-error">Message should be at least 10 characters.</p>
+            </div>
+
+            <button type="submit" class="btn btn-primary" id="contactSubmitBtn" style="width:100%; justify-content:center;">Send Message</button>
+            <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+
+        <div class="contact-side">
+          <div class="info-card">
+            <span class="glyph">📍</span>
+            <h3>Let's talk</h3>
+            <p>Whether it's a full-stack build, a frontend challenge, or an AR/VR idea — I'd love to hear about it.</p>
+          </div>
+          <div>
+            <h3 style="margin-bottom:14px;">Find me elsewhere</h3>
+            <div class="social-grid" id="socialGrid"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <p>© 2026 Tarun Kumar. Designed with ❤️ and built with modern web technologies.</p>
+</footer>
+
+<!-- ============ PROJECT DETAILS MODAL ============ -->
+<div class="modal-overlay" id="projectModalOverlay" role="dialog" aria-modal="true" aria-labelledby="projectModalTitle">
+  <div class="modal-box">
+    <div class="modal-head">
+      <h3 id="projectModalTitle">Project</h3>
+      <button class="modal-close" id="projectModalClose" aria-label="Close project details">✕</button>
+    </div>
+    <div class="modal-content" id="projectModalBody"></div>
+  </div>
+</div>
+
+<!-- ============ GLOBAL SEARCH PALETTE ============ -->
+<div class="modal-overlay search-overlay" id="searchOverlay" role="dialog" aria-modal="true" aria-label="Search portfolio">
+  <div class="modal-box search-box">
+    <div class="search-input-row">
+      <span class="glyph" aria-hidden="true">🔍</span>
+      <label for="globalSearchInput" class="visually-hidden">Search the whole portfolio</label>
+      <input type="search" id="globalSearchInput" placeholder="Search projects, skills, about, experience…" autocomplete="off">
+      <button class="clear-btn" id="searchClearBtn" type="button" aria-label="Clear search">✕</button>
+      <span class="search-esc" aria-hidden="true">ESC</span>
+    </div>
+    <div class="search-results" id="searchResults" role="listbox"></div>
+  </div>
+</div>
+
+<script src="data.js"></script>
+<script src="Portfolio.js"></script>
+<script>
+  // Populate content that comes straight from data.js
+  document.addEventListener("DOMContentLoaded", function () {
+    if (typeof ABOUT_CONTENT !== "undefined") {
+      document.getElementById("aboutIntro").textContent = ABOUT_CONTENT.intro;
+      document.getElementById("aboutGoal").textContent = ABOUT_CONTENT.goal;
+      document.getElementById("eduDegree").textContent = ABOUT_CONTENT.education.degree;
+      document.getElementById("eduSchool").textContent = ABOUT_CONTENT.education.school;
+      document.getElementById("eduNote").textContent = ABOUT_CONTENT.education.note;
+
+      var cardsHtml = [
+        '<div class="info-card"><span class="glyph">🎓</span><h3>Education</h3><p>' + ABOUT_CONTENT.education.degree + ' — ' + ABOUT_CONTENT.education.school + '. ' + ABOUT_CONTENT.education.note + '</p></div>'
+      ];
+      ABOUT_CONTENT.strengths.forEach(function (s) {
+        cardsHtml.push('<div class="info-card"><span class="glyph">' + s.icon + '</span><h3>' + s.title + '</h3><p>' + s.text + '</p></div>');
+      });
+      document.getElementById("aboutCards").innerHTML = cardsHtml.join("");
+    }
+
+    if (typeof SOCIAL_LINKS !== "undefined") {
+      document.getElementById("socialGrid").innerHTML = SOCIAL_LINKS.map(function (s) {
+        return '<a class="social-link" href="' + s.url + '" target="_blank" rel="noopener" title="' + s.label + '"><img src="' + s.icon + '" alt="' + s.label + '" loading="lazy"></a>';
+      }).join("");
+    }
+  });
+</script>
+</body>
+</html>
