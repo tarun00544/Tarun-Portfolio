@@ -36,7 +36,6 @@ const SKILLS = [
 
   // Languages
   { name: "Java", category: "languages", icon: "☕", desc: "Object-oriented programming language." },
-  { name: "Python", category: "languages", icon: "🐍", desc: "General-purpose scripting & backend." },
   { name: "C / C++", category: "languages", icon: "💻", desc: "Systems-level programming fundamentals." },
   { name: "Data Structures & Algorithms", category: "languages", icon: "🧩", desc: "Problem solving & efficient code." },
 
@@ -94,8 +93,41 @@ const PROJECT_CATEGORIES = ["All", "Frontend", "Backend", "MERN", "AR/VR"];
 */
  const PROJECTS = [
 
+   // ==========================================
+  //  BLOODCARE - BLOOD DONATION MANAGEMENT SYSTEM
   // ==========================================
-  // 1. CARECONNECT AI - GRAVITON HACKATHON 2026
+    {
+  id: "bloodcare",
+  title: "BLOODCARE - Blood Donation Management System",
+  category: "Python Flask",
+  type: "FULL STACK",
+  tech: [
+    "Python",
+    "Flask",
+    "MySQL",
+    "HTML5",
+    "CSS3",
+    "JavaScript",
+    "REST API",
+    "Role-Based Authentication",
+    "Responsive Design"
+  ],
+  icon: "https://cdn-icons-png.flaticon.com/512/3004/3004458.png",
+  description: "BLOODCARE is a full-stack blood donation management system designed to connect blood donors, recipients, hospitals, and administrators through a centralized digital platform. It features separate admin and user portals, secure role-based authentication, donor management, blood inventory tracking, hospital management, blood request approval and rejection, stock expiry monitoring, and dashboard analytics. The platform streamlines blood donation operations and improves the efficiency of blood resource management.",
+  links: [
+    {
+      label: "View BLOODCARE",
+      url: "https://blood-donation-management-system-pksn.onrender.com/"
+    },
+    {
+      label: "View Source Code",
+      url: "https://github.com/tarun00544/Blood-Donation-Management-System"
+    }
+  ]
+},
+
+  // ==========================================
+  //  CARECONNECT AI - GRAVITON HACKATHON 2026
   // ==========================================
   {
     id: "careconnect-ai",
@@ -116,17 +148,51 @@ const PROJECT_CATEGORIES = ["All", "Frontend", "Backend", "MERN", "AR/VR"];
       "Responsive Design"
     ],
     icon: "https://www.hhaexchange.com/wp-content/uploads/2023/02/cc-kg-new.webp", 
-    description: "CareConnect AI is an innovative full-stack healthcare platform developed during Graviton Hackathon 2026 at CGC University, Mohali, by Team Tech Sparks. Built around the vision 'One Platform. Complete Healthcare Journey.', it integrates AI-powered symptom guidance, intelligent doctor recommendations, doctor discovery, appointment booking, hospital and bed management, medicine discovery, and patient management into one centralized platform. The solution aims to simplify healthcare accessibility through intelligent technology and seamless digital experiences.",
+    description: "CareConnect AI is an innovative full-stack healthcare platform developed during Graviton Hackathon 2026 at CGC University, Mohali, by Team Tech Sparks. Built around the vision 'One Platform. Complete Healthcare Journey.' The solution aims to simplify healthcare accessibility through intelligent technology and seamless digital experiences.",
     links: [
       {
         label: "Explore Live Platform",
         url: "https://care-connect-ai-1mu6.vercel.app/"
+      },
+      {
+        label: "View Source Code",
+        url: "https://github.com/tarun00544/CareConnect-AI"
       }
     ]
   },
 
   // ==========================================
-  // 2. JAI MAA COLLECTIONS - CLIENT PROJECT
+  //  CAMPUS GUARDIAN - FULL STACK MERN PROJECT
+  // ==========================================
+  {
+    id: "campus-guardian",
+    title: "Campus Guardian",
+    category: "MERN",
+    type: "FULL STACK",
+    tech: [
+      "MERN Stack",
+      "Authentication",
+      "Responsive Design",
+      "Campus Safety",
+      "Emergency Management",
+      "Real-Time Notifications"
+    ],
+    icon: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKm1n82PoHCXp8ChgZTFyhHKAXIjSCpoqxsksGbZYXGA&s=10",
+    description: "Campus Guardian is a full-stack MERN campus safety platform that connects students, faculty, staff, and administrators through a centralized digital support system. It enables campus issue reporting, emergency management, real-time notifications, and lost-and-found services, helping institutions streamline incident response and improve campus safety and communication.",
+    links: [
+      {
+        label: "View Campus Guardian",
+        url: "https://frontend-x8w1.vercel.app/"
+      },
+      {
+        label: "View Source Code",
+        url: "https://github.com/tarun00544/campus-guardian"
+      }
+    ]
+  },
+
+  // ==========================================
+  //  JAI MAA COLLECTIONS - 2CLIENT PROJECT
   // ==========================================
   {
     id: "jai-maa-collections",
@@ -150,40 +216,14 @@ const PROJECT_CATEGORIES = ["All", "Frontend", "Backend", "MERN", "AR/VR"];
     description: "A professional full-stack e-commerce platform developed as a client-based project for JAI MAA COLLECTIONS. The platform delivers a complete online jewellery shopping experience with product browsing, category-based navigation, user authentication, shopping cart, wishlist, checkout, order management, and administrative functionality. Designed with a modern, responsive interface to provide customers with a seamless shopping experience across devices.",
     links: [
       {
-        label: "Visit Customer Website",
+        label: "Visit Client Website",
         url: "https://www.jaimacollections.com/"
       }
     ]
   },
 
   // ==========================================
-  // 3. CAMPUS GUARDIAN - FULL STACK
-  // ==========================================
-  {
-    id: "campus-guardian",
-    title: "Campus Guardian",
-    category: "MERN",
-    type: "FULL STACK",
-    tech: [
-      "MERN Stack",
-      "Authentication",
-      "Responsive Design",
-      "Campus Safety",
-      "Emergency Management",
-      "Real-Time Notifications"
-    ],
-    icon: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKm1n82PoHCXp8ChgZTFyhHKAXIjSCpoqxsksGbZYXGA&s=10",
-    description: "Campus Guardian is a full-stack MERN campus safety platform that connects students, faculty, staff, and administrators through a centralized digital support system. It enables campus issue reporting, emergency management, real-time notifications, and lost-and-found services, helping institutions streamline incident response and improve campus safety and communication.",
-    links: [
-      {
-        label: "View Campus Guardian",
-        url: "https://frontend-x8w1.vercel.app/"
-      }
-    ]
-  },
-
-  // ==========================================
-  // 4. JANAMAT YUG - CLIENT PROJECT
+  //  JANAMAT YUG - 1CLIENT PROJECT
   // ==========================================
    {
   id: "news-website",
@@ -203,18 +243,14 @@ const PROJECT_CATEGORIES = ["All", "Frontend", "Backend", "MERN", "AR/VR"];
   description: "A professional full-stack digital news platform developed for JANAMAT YUG Digital Channel as a client project. Built using the MERN stack, the platform provides categorized news content, API integration, responsive layouts, and an accessible user experience. Designed to strengthen the channel's digital presence and deliver news content across devices.",
   links: [
     {
-      label: "View Live Demo",
-      url: "https://janamat-yug.vercel.app/"
-    },
-    {
       label: "Visit Client Website",
       url: "https://janamat-yug-sandy.vercel.app/index.html"
     }
   ]
-},
+ },
 
   // ==========================================
-  // 5. FOOD DELIVERY APP - AVAILABLE FOR SALE
+  //  FOOD DELIVERY APP - VITAL SKILLS INTERNSHIP
   // ==========================================
    {
   id: "food-delivery-app",
@@ -236,24 +272,24 @@ const PROJECT_CATEGORIES = ["All", "Frontend", "Backend", "MERN", "AR/VR"];
   description: "A full-stack food delivery platform developed as part of backend development internship training with Vital Skills in association with TRYST, IIT Delhi. Built using the MERN stack, the application features restaurant listings, user authentication, REST API integration, order management, payment integration, and a responsive user interface. The project demonstrates practical experience in full-stack application development and backend integration.",
   links: [
     {
-      label: "View Live Demo",
+      label: "View Food Delivery App",
       url: "https://food-express-full-stack-food-delive.vercel.app/"
     },
     {
-      label: "Contact for Project",
-      url: "#contact"
+      label: "View source code",
+      url: "https://github.com/tarun00544/FoodExpress-FullStack-Food-Delivery-App"
     }
   ]
 },
 
   // ==========================================
-  // 6. MOVIE RECOMMENDATION - VITAL SKILLS
+  //  MOVIE RECOMMENDATION - LTSU DBMS PROJECT
   // ==========================================
   {
     id: "movie-recommendation-website",
     title: "Movie Recommendation Website – CINEVAULT",
     category: "Backend",
-    type: "INTERNSHIP PROJECT",
+    type: "LTSU DBMS PROJECT",
     tech: [
       "Node.js",
       "Express.js",
@@ -262,17 +298,21 @@ const PROJECT_CATEGORIES = ["All", "Frontend", "Backend", "MERN", "AR/VR"];
       "Backend Development"
     ],
     icon: "https://assets.goal.com/images/v3/blted575fe7335a4ea7/cinevault_master_logo.jpg?auto=webp&format=pjpg&width=3840&quality=60",
-    description: "CINEVAULT is a movie recommendation platform developed as part of the DBMS project under L&T EduTech during the 4th semester at Lamrin Tech Skills University. Built using Node.js, Express.js, and MongoDB, the application focuses on database-driven movie management, user preferences, ratings, and personalized movie recommendations. The project demonstrates practical implementation of database concepts, backend development, and data management.",
+    description: "CINEVAULT is a movie recommendation platform developed as part of the DBMS project under L&T EduTech during the 4th semester at Lamrin Tech Skills University. Built using MERN, the application focuses on database-driven movie management, user preferences, ratings, and personalized movie recommendations.",
     links: [
       {
         label: "View CINEVAULT",
         url: "https://movie-project-swart-eta.vercel.app/"
+      },
+      {
+        label: "View Source Code",
+        url: "https://github.com/tarun00544/CineVault-Full-Stack-Movie-Recommendation-Platform"
       }
     ]
   },
 
   // ==========================================
-  // 7. WAREHOUSE MANAGEMENT - L&T EDUTECH
+  //  WAREHOUSE MANAGEMENT - L&T EDUTECH
   // ==========================================
   {
     id: "warehouse-management",
@@ -292,12 +332,16 @@ const PROJECT_CATEGORIES = ["All", "Frontend", "Backend", "MERN", "AR/VR"];
       {
         label: "View Project",
         url: "https://warehousemanagement-with-web.onrender.com/"
+      },
+      {
+        label: "View Source Code",
+        url: "https://github.com/tarun00544/WarehouseManagement-with-web"
       }
     ]
   },
 
   // ==========================================
-  // 8. INDIAN CULTURAL HERITAGE - SIH 2025
+  //  INDIAN CULTURAL HERITAGE - SIH 2025
   // ==========================================
   {
     id: "indian-cultural-heritage",
@@ -317,12 +361,13 @@ const PROJECT_CATEGORIES = ["All", "Frontend", "Backend", "MERN", "AR/VR"];
       {
         label: "Explore Project",
         url: "https://indian-cultural-heritage.vercel.app/"
-      }
+      },
+       
     ]
   },
 
   // ==========================================
-  // 9. 360 VR EXPERIENCE - NIELIT ROPAR
+  //  360 VR EXPERIENCE - NIELIT ROPAR
   // ==========================================
   {
     id: "vr-experience",
@@ -342,6 +387,7 @@ const PROJECT_CATEGORIES = ["All", "Frontend", "Backend", "MERN", "AR/VR"];
         label: "College View",
         url: "https://tarun00544.github.io/AR-VR-3D/"
       },
+      
       {
         label: "Hostel View",
         url: "https://hostel-vr.vercel.app/"
@@ -350,13 +396,13 @@ const PROJECT_CATEGORIES = ["All", "Frontend", "Backend", "MERN", "AR/VR"];
   },
 
   // ==========================================
-  // 10. ECOSMART PRO - HACKATHON PROJECT
+  //  ECOSMART PRO - SLIET HACKATHON PROJECT
   // ==========================================
   {
     id: "ecosmart-pro",
     title: "EcoSmart Pro",
     category: "Frontend",
-    type: "HACKATHON PROJECT",
+    type: "SLIET HACKATHON PROJECT",
     tech: [
       "JavaScript",
       "UI/UX Design",
@@ -369,12 +415,16 @@ const PROJECT_CATEGORIES = ["All", "Frontend", "Backend", "MERN", "AR/VR"];
       {
         label: "View Project",
         url: "https://smart-energy-saver-tan.vercel.app/"
+      },
+      {
+        label: "View Source Code",
+        url: "https://github.com/tarun00544/Smart-Energy-Saver"
       }
     ]
   },
 
   // ==========================================
-  // 11. FOOD EXPRESS
+  //  FOOD EXPRESS
   // ==========================================
   {
     id: "food-express",
@@ -390,8 +440,12 @@ const PROJECT_CATEGORIES = ["All", "Frontend", "Backend", "MERN", "AR/VR"];
     description: "A food delivery web application featuring restaurant listings, interactive food menus, an intuitive ordering interface, and a responsive user experience.",
     links: [
       {
-        label: "Order Now",
+        label: "View Food Express",
         url: "https://foodexpress-fooddeliveryapp.vercel.app/"
+      },
+      {
+        label: "View Source Code",
+        url: "https://github.com/tarun00544/fronted-UI-UX-Assignment3"
       }
     ]
   },
@@ -414,12 +468,16 @@ const PROJECT_CATEGORIES = ["All", "Frontend", "Backend", "MERN", "AR/VR"];
       {
         label: "Play Now",
         url: "https://drum-kit-three-tau.vercel.app/"
+      },
+      {
+        label: "View Source Code",
+        url: "https://github.com/tarun00544/Drum-Kit"
       }
     ]
   },
 
   // ==========================================
-  // 13. SOLVEMATE AI
+  //  SOLVEMATE AI
   // ==========================================
   {
     id: "solvemate-ai",
@@ -441,7 +499,7 @@ const PROJECT_CATEGORIES = ["All", "Frontend", "Backend", "MERN", "AR/VR"];
   },
 
   // ==========================================
-  // 14. ROCK PAPER SCISSORS
+  //  ROCK PAPER SCISSORS
   // ==========================================
   {
     id: "rock-paper-scissors",
@@ -458,12 +516,16 @@ const PROJECT_CATEGORIES = ["All", "Frontend", "Backend", "MERN", "AR/VR"];
       {
         label: "Play Now",
         url: "https://rock-paper-scissors-xi-sage.vercel.app/"
+      },
+      {
+        label: "View Source Code",
+        url: "https://github.com/tarun00544/RockPaperScissors"
       }
     ]
   },
 
   // ==========================================
-  // 15. REGISTRATION PORTAL
+  //  REGISTRATION PORTAL
   // ==========================================
   {
     id: "registration-portal",
@@ -480,11 +542,15 @@ const PROJECT_CATEGORIES = ["All", "Frontend", "Backend", "MERN", "AR/VR"];
       {
         label: "Register Now",
         url: "https://registration-portal-henna.vercel.app/"
+      },
+      {
+        label: "View Source Code",
+        url: "https://github.com/tarun00544/Registration-Portal"
       }
     ]
   }, 
  // ==========================================
-// 16. E-COMMERCE WEBSITE - L&T EDUTECH
+//  E-COMMERCE WEBSITE - L&T EDUTECH
 // ==========================================
 {
   id: "ecommerce-website",
@@ -504,12 +570,16 @@ const PROJECT_CATEGORIES = ["All", "Frontend", "Backend", "MERN", "AR/VR"];
     {
       label: "Explore E-Commerce Website",
       url: "https://lnt-project1.vercel.app/"
+    },
+    {
+      label: "View Source Code",
+      url: "https://github.com/tarun00544/LNT-Project1"
     }
   ]
 },
 
 // ==========================================
-// 17. DEVELOPER PORTFOLIO - L&T EDUTECH
+//  DEVELOPER PORTFOLIO - L&T EDUTECH
 // ==========================================
 {
   id: "developer-portfolio",
@@ -529,32 +599,14 @@ const PROJECT_CATEGORIES = ["All", "Frontend", "Backend", "MERN", "AR/VR"];
     {
       label: "View Portfolio Project",
       url: "https://lnt-project2.vercel.app/"
+    },
+    {
+      label: "View Source Code",
+      url: "https://github.com/tarun00544/LNT-Project2"
     }
   ]
 },
 
-  // ==========================================
-  // 18. LOGIN PAGE
-  // ==========================================
-  {
-    id: "login-page",
-    title: "Login Page",
-    category: "Frontend",
-    tech: [
-      "HTML",
-      "CSS",
-      "JavaScript",
-      "Authentication UI"
-    ],
-    icon: "https://cdn-icons-png.flaticon.com/512/3966/3966442.png",
-    description: "A modern login interface featuring email and password fields, remember-me functionality, password recovery navigation, and a sign-up option.",
-    links: [
-      {
-        label: "View Login Page",
-        url: "https://loginpage-web-wine.vercel.app/"
-      }
-    ]
-  }
 
 ];
 
