@@ -93,35 +93,7 @@ const PROJECT_CATEGORIES = ["All", "Frontend", "Backend", "MERN", "AR/VR"];
 */
  const PROJECTS = [
 
-    {
-  id: "bloodcare",
-  title: "BLOODCARE - Blood Donation Management System",
-  category: "Python Flask",
-  type: "FULL STACK",
-  tech: [
-    "Python",
-    "Flask",
-    "MySQL",
-    "HTML5",
-    "CSS3",
-    "JavaScript",
-    "REST API",
-    "Role-Based Authentication",
-    "Responsive Design"
-  ],
-  icon: "https://cdn-icons-png.flaticon.com/512/3004/3004458.png",
-  description: "BLOODCARE is a full-stack blood donation management system designed to connect blood donors, recipients, hospitals, and administrators through a centralized digital platform. It features separate admin and user portals, secure role-based authentication, donor management, blood inventory tracking, hospital management, blood request approval and rejection, stock expiry monitoring, and dashboard analytics. The platform streamlines blood donation operations and improves the efficiency of blood resource management.",
-  links: [
-    {
-      label: "View BLOODCARE",
-      url: "https://blood-donation-management-system-pksn.onrender.com/"
-    },
-    {
-      label: "View Source Code",
-      url: "https://github.com/tarun00544/Blood-Donation-Management-System"
-    }
-  ]
-},
+    
 
    // ==========================================
   //  BLOODCARE - BLOOD DONATION MANAGEMENT SYSTEM
